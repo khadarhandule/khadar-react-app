@@ -14,20 +14,20 @@ import UncontrolledInput from './components/UncontrolledInput';
 function App(){
   return (
     <>
-    {/* <ThemeToggle/> */}
-    {/* <NameForm/> */}
-    {/* <WelcomeMsg isLoggedIn={false}/> */}
-    {/* <UserList/> */}
-    {/* <UncontrolledInput/> */}
-    {/* <Dashboard  isLoggedIn ={true}/> */}
-  {/* <Notification hasMessage= {true} /> */}
+     <ThemeToggle/> 
+     <NameForm/> 
+     <WelcomeMsg isLoggedIn={false}/> 
+     <UserList/> 
+     <UncontrolledInput/> 
+     <Dashboard  isLoggedIn ={true}/> 
+  <Notification hasMessage= {true} /> 
    <Greetings name="Khadar"surname="Abdilahi" />
      <Header />
-     {/* <Inputter/> */}
-     {/* <Greetings name="Khadar"surname="Abdilahi" /> */}
-     {/* <ClickExample/> */}
+      <Inputter/>
+      <Greetings name="Khadar"surname="Abdilahi" />
+     <ClickExample/>
      
-      {/* <Counter/> */}
+      <Counter/> 
      
     </>
   )
